@@ -36,7 +36,7 @@
 
 ## Key Facts
 
-- Name: Shota Martkoplishvili; Georgian: შოთა მარტყოფლიშვილი; also written Shota Martqoplishvili, Shota Martkophlishvili, Shota Martkoplisvili
+- Name: Shota Martkoplishvili; Georgian: შოთა მარტყოფლიშვილი; also written Shota Martqoplishvili, Shota Martkophlishvili, Shota Martyoplishvili, Shota Martkoplisvili
 - Roles: AI lecturer, AI engineer
 - Teaches at: Skillwill (vocational college, Georgia) — modules on prompt engineering and introduction to AI
 - Focus: AI agents, AI automation, workflow optimization, AI education
