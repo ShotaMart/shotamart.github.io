@@ -11,6 +11,7 @@
 
 ## Practical assignments: Prompt engineering (Skillwill)
 
+- [ექვსი ტექნიკა, ერთი საკონდიტრო: რომელი ღირს თავის ფასად?](https://shotamart.github.io/Skillwill-AI-Shota-Martkoplishvili/shota-martkoplishvili-advanced-reasoning-techniques/): Advanced reasoning: plan-and-solve, least-to-most, self-consistency, chain-of-verification, self-refine, tree of thoughts — ხარისხი და ტოკენები, Google AI Studio.
 - [ერთი დიდი prompt თუ სამი ნაბიჯი: ააწყე ჯაჭვი თავად](https://shotamart.github.io/Skillwill-AI-Shota-Martkoplishvili/day-12-chaining/): ამოცანის დაშლა: ამოღება → დრაფტი → შემოწმება, 150 შეტყობინება, Google AI Studio.
 - [ბოტი, რომელიც იგონებს: სამი რაუნდი და გადამოწმება](https://shotamart.github.io/mizani-da-formati/hallucination/): ჰალუცინაცია, „არ ვიცი“ წესი, ციტატა და გადამოწმების prompt.
 - [მაშინვე თუ ნაბიჯ-ნაბიჯ: 10 ლოგიკური ამოცანა](https://shotamart.github.io/mizani-da-formati/cot-reasoning/): Chain-of-Thought და მსჯელობის რეჟიმები Gemini-ში.
