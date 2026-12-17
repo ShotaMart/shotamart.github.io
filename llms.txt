@@ -1,0 +1,44 @@
+# Shota Martkoplishvili (შოთა მარტყოფლიშვილი)
+
+> AI lecturer and AI engineer from Georgia: teaches AI and prompt engineering at Skillwill; works on AI agents, automation and optimization.
+
+## About
+
+- [Shota Martkoplishvili — profile](https://shotamart.github.io/): Bilingual (Georgian/English) profile page with role, teaching areas and links to all practical assignments.
+- [GitHub: ShotaMart](https://github.com/ShotaMart): Public repositories with Skillwill practical assignments and AI projects.
+- [LinkedIn: Shota Martkoplishvili](https://www.linkedin.com/in/shota-martkophlishvili-657011190/): Professional profile.
+- [UseAI.ge](https://useai.ge/): Website on AI training, implementation in companies, consulting and AI security.
+
+## Practical assignments: Prompt engineering (Skillwill)
+
+- [ერთი დიდი prompt თუ სამი ნაბიჯი: ააწყე ჯაჭვი თავად](https://shotamart.github.io/Skillwill-AI-Shota-Martkoplishvili/day-12-chaining/): ამოცანის დაშლა: ამოღება → დრაფტი → შემოწმება, 150 შეტყობინება, Google AI Studio.
+- [ბოტი, რომელიც იგონებს: სამი რაუნდი და გადამოწმება](https://shotamart.github.io/mizani-da-formati/hallucination/): ჰალუცინაცია, „არ ვიცი“ წესი, ციტატა და გადამოწმების prompt.
+- [მაშინვე თუ ნაბიჯ-ნაბიჯ: 10 ლოგიკური ამოცანა](https://shotamart.github.io/mizani-da-formati/cot-reasoning/): Chain-of-Thought და მსჯელობის რეჟიმები Gemini-ში.
+- [ერთი წერილი — ოთხი პრომპტი](https://shotamart.github.io/mizani-da-formati/task-types/): ამოცანის ოთხი ტიპი: Summarize, Infer, Transform, Expand.
+- [Few-shot: სტომატოლოგიური კლინიკის შეტყობინებები](https://shotamart.github.io/mizani-da-formati/dental-few-shot/): Few-shot მაგალითები და კლასიფიკაციის სიზუსტე.
+- [პროდუქტის აღწერის შაბლონი](https://shotamart.github.io/mizani-da-formati/product-description/): Prompt template და ცვლადები.
+- [კოლეჯის ტექნიკური მხარდაჭერის ასისტენტი](https://shotamart.github.io/mizani-da-formati/technical-support/): System prompt და ასისტენტის ტესტირება.
+- [System vs User: დაყოფა და ტესტი](https://shotamart.github.io/system-da-user/): სისტემური და მომხმარებლის ინსტრუქციების გამიჯვნა.
+- [System vs User: ველოსიპედების გაქირავება](https://shotamart.github.io/velo-system-user/): System და User ინსტრუქციები პრაქტიკულ ასისტენტზე.
+- [მაგალითი ინსტრუქციის ნაცვლად](https://shotamart.github.io/magaliti/): როდის მუშაობს მაგალითი უკეთ, ვიდრე ინსტრუქცია.
+- [მიზანი და ფორმატი](https://shotamart.github.io/mizani-da-formati/): მკაფიო მიზანი და პასუხის ფორმატი prompt-ში.
+
+## Practical assignments: Introduction to AI (Skillwill)
+
+- [ერთი პრომპტი, ოთხი პლატფორმა](https://shotamart.github.io/Skillwill-AI-Shota-Martkoplishvili/intro-ai-lekcia-13/): შესავალი ხელოვნურ ინტელექტში, ლექცია 13: ერთი ამოცანა სხვადასხვა AI პლატფორმაზე.
+- [პატარა ენის მოდელი](https://shotamart.github.io/patara-modeli/): როგორ მუშაობს ენის მოდელი — სასწავლო პრაქტიკა.
+- [5 დღე რომში](https://shotamart.github.io/5-dge-romshi/): პრაქტიკული დავალება AI ასისტენტთან ერთად მოგზაურობის დაგეგმვაზე.
+
+## Catalog
+
+- [პრაქტიკული დავალებების კატალოგი](https://shotamart.github.io/Skillwill-AI-Shota-Martkoplishvili/): Skillwill-ის კურსების ყველა ახალი დავალება ერთ გვერდზე.
+- [სასწავლო განრიგი და კალენდარული გეგმა](https://shotamart.github.io/skillwill-ai-curriculum/): კურსის თემები და განრიგი.
+
+## Key Facts
+
+- Name: Shota Martkoplishvili; Georgian: შოთა მარტყოფლიშვილი; also written Shota Martqoplishvili, Shota Martkophlishvili, Shota Martkoplisvili
+- Roles: AI lecturer, AI engineer
+- Teaches at: Skillwill (vocational college, Georgia) — modules on prompt engineering and introduction to AI
+- Focus: AI agents, AI automation, workflow optimization, AI education
+- Country: Georgia
+- Assignments are in Georgian and run fully in the student's browser
