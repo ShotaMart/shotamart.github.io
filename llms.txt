@@ -27,6 +27,7 @@
 
 ## Practical assignments: Introduction to AI (Skillwill)
 
+- [თარო 16 — ონლაინმაღაზიის AI ასისტენტი [9A3ZW]](https://shotamart.github.io/Skillwill-AI-Shota-Martkoplishvili/shota-martkoplishvili-online-store-ai-readiness/): შესავალი ხელოვნურ ინტელექტში, ლექცია 16. ონლაინმაღაზიის ქეისზე ჩამოაყალიბე მონაცემთა გამოყენების სამი წესი და დაახარისხე 15 AI პროდუქტი.
 - [ჰალუცინაციაზე ნადირობა [YTK7D]](https://shotamart.github.io/Skillwill-AI-Shota-Martkoplishvili/shota-martkoplishvili-hallucination-fact-checking/): შესავალი ხელოვნურ ინტელექტში, ლექცია 15. ხუთი ქართული ფაქტის გადამოწმება და AI-ის საწყისი და წყაროზე დაყრდნობილი პასუხების შედარება Google AI Studio-ში.
 - [AI-ის ისტორიის ქვიზ-საიტი: 30 კითხვიდან საერთო რეიტინგამდე](https://shotamart.github.io/Skillwill-AI-Shota-Martkoplishvili/shota-martkoplishvili-ai-history-quiz-site/): შესავალი ხელოვნურ ინტელექტში, ლექცია 14: 30 კითხვა პრეზენტაციიდან და ქვიზ-საიტი საერთო რეიტინგით Google AI Studio Build-ში.
 - [ერთი პრომპტი, ოთხი პლატფორმა](https://shotamart.github.io/Skillwill-AI-Shota-Martkoplishvili/intro-ai-lekcia-13/): შესავალი ხელოვნურ ინტელექტში, ლექცია 13: ერთი ამოცანა სხვადასხვა AI პლატფორმაზე.
