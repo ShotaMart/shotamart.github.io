@@ -28,6 +28,7 @@
 
 ## Practical assignments: Introduction to AI (Skillwill)
 
+- [Claude და Dot — სიახლიდან ქართულ ნიუსქარდამდე [2468X]](https://shotamart.github.io/Skillwill-AI-Shota-Martkoplishvili/shota-martkoplishvili-claude-dot-news-card/): შესავალი ხელოვნურ ინტელექტში, ლექცია 17. Claude ამზადებს OpenAI-ის სიახლის ანგარიშს. Dot საერთო საქაღალდეში კითხულობს ანგარიშს და ქმნის ქართულ ნიუსქარდს.
 - [როგორ მუშაობს AI — ქართული საიტი [5H24R]](https://shotamart.github.io/Skillwill-AI-Shota-Martkoplishvili/shota-martkoplishvili-mit-learn-georgian-site/): შესავალი ხელოვნურ ინტელექტში, ლექცია 17. Google AI Studio Build-ში ააწყვე MIT Learn-ის სტატიის რვა გვერდი ქართულად, გამოაქვეყნე საიტი და ჩააბარე რვა სქრინშოტი ერთ PDF-ში.
 - [თარო 16 — ონლაინმაღაზიის AI ასისტენტი [9A3ZW]](https://shotamart.github.io/Skillwill-AI-Shota-Martkoplishvili/shota-martkoplishvili-online-store-ai-readiness/): შესავალი ხელოვნურ ინტელექტში, ლექცია 16. ონლაინმაღაზიის ქეისზე ჩამოაყალიბე მონაცემთა გამოყენების სამი წესი და დაახარისხე 15 AI პროდუქტი.
 - [ჰალუცინაციაზე ნადირობა [YTK7D]](https://shotamart.github.io/Skillwill-AI-Shota-Martkoplishvili/shota-martkoplishvili-hallucination-fact-checking/): შესავალი ხელოვნურ ინტელექტში, ლექცია 15. ხუთი ქართული ფაქტის გადამოწმება და AI-ის საწყისი და წყაროზე დაყრდნობილი პასუხების შედარება Google AI Studio-ში.
