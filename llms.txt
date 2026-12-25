@@ -11,6 +11,7 @@
 
 ## Practical assignments: Prompt engineering (Skillwill)
 
+- [ინვოისებიდან დეშბორდამდე](https://shotamart.github.io/Skillwill-AI-Shota-Martkoplishvili/shota-martkoplishvili-invoices-to-dashboard-few-shot/): Prompt ინჟინერია, დღე 19. 10 ინვოისის ფოტოდან few-shot მაგალითებით შექმენი ერთი ცხრილი და ააწყვე დინამიკური ვებ-დეშბორდი Claude-ით.
 - [შემაჯამებელი ქვიზი: 50 ტესტი პრომპტ ინჟინერიაში](https://shotamart.github.io/Skillwill-AI-Shota-Martkoplishvili/shota-martkoplishvili-prompt-engineering-review-quiz/): Prompt ინჟინერია, დღეები 1–18. 50 ტესტი ცნებებზე, ტექნიკებზე, პატერნებსა და ხუთ ქეისზე. პასუხები PDF-ად ბარდება.
 - [წიგნების გაცვლა უბნის ბიბლიოთეკაში [KS9FX]](https://shotamart.github.io/Skillwill-AI-Shota-Martkoplishvili/shota-martkoplishvili-library-book-swap-patterns/): Prompt ინჟინერია, დღე 16. წიგნების გაცვლის ქეისზე აირჩიე ერთი როლი, დაწერე სამკითხვიანი intake პრომპტი და Google AI Studio-ში გამოიყენე ოთხი პატერნი.
 - [ნაძვნარი 7 — რომელია გადახდის მოქმედი ვადა? [ZCL7A]](https://shotamart.github.io/Skillwill-AI-Shota-Martkoplishvili/shota-martkoplishvili-context-engineering-documents/): Prompt ინჟინერია, დღე 15. Google AI Studio-ში შეადარე ერთი და იმავე დოკუმენტების ორი წყობა, გადაამოწმე ციტატები და ამოიკითხე ქვითრის ფოტო.
